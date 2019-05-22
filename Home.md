@@ -1,5 +1,7 @@
 Welcome to the vim-utb wiki!
 
+# メモ
+
 ## 参考になりそうなページ
 * カラーコードチートシート<br>
   https://jonasjacek.github.io/colors/
