@@ -1,5 +1,3 @@
-Welcome to the vim-utb wiki!
-
 # メモ
 
 ## 参考になりそうなページ
